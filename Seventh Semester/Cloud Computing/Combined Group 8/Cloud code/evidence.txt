@@ -1,0 +1,16 @@
+DEMO 1: Role-based access (local simulation)
+student  read_own_grade           in_scope=True  -> ALLOW
+student  read_own_grade           in_scope=False -> DENY
+student  update_assigned_grade    in_scope=True  -> DENY
+faculty  update_assigned_grade    in_scope=True  -> ALLOW
+finance  process_fee              in_scope=True  -> ALLOW
+admin    read_own_grade           in_scope=True  -> DENY
+service  write_registration       in_scope=True  -> ALLOW
+
+DEMO 2: Authenticated file encryption (Fernet)
+Plaintext: student_id,grade | TEST-001,A
+Ciphertext sample: gAAAAABrEUJizJ382MPKFTUL1KsXAg1830k7qpsZx5fvtOYctTqW-gIW9jzHcRai5...
+Correct key restores original: PASS
+Wrong key rejected: PASS
+Tampered ciphertext rejected: PASS
+All tests passed. Temporary files removed.
