@@ -1,0 +1,5 @@
+Application authorization pseudocode (not deployable IAM JSON)
+Default: DENY unless an explicit scoped allow matches.
+P1: ALLOW read_grade IF role == student AND record.student_id == authenticated_user.id
+P2: ALLOW update_grade IF role == faculty AND record.course_id IN authenticated_user.assigned_courses AND assessment_window_open
+P3: ALLOW write_registration IF role == registration_service AND token_is_valid AND resource == registration_table AND operation == insert

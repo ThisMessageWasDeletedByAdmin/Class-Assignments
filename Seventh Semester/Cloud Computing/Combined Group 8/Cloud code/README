@@ -1,0 +1,144 @@
+## 1. Project Overview
+
+Complex Computing Problem (CCP) – Cloud Computing
+
+This project demonstrates a layered cloud security strategy for a university environment. It focuses on Identity and Access Management (IAM), Role-Based Access Control (RBAC), authenticated encryption, network segmentation, least privilege, and security audit logging.
+
+The project includes a command-line demonstration, an interactive security dashboard, and an animated educational presentation.
+
+## 2. System Requirements
+
+- Python 3.10 or later
+- Visual Studio Code or another Python IDE
+- Streamlit
+- Cryptography
+- Modern web browser (Chrome or Microsoft Edge)
+
+## 3. Project Files
+
+- `app.py` – Interactive Streamlit security dashboard.
+- `demo.py` – Original command-line security demonstration.
+- `Presentation.html` – Interactive animated presentation.
+- `evidence.txt` – Original command-line execution results.
+- `policies.txt` – Authorization policy examples.
+- `narration.txt` – Documentary narration script.
+- `README.txt` – Project documentation and execution instructions.
+- `problem statement.pdf` – University CCP requirements.
+
+## 4. Installation
+
+Open the project directory in a terminal and install the required dependencies:
+
+```powershell
+python -m pip install cryptography streamlit
+```
+
+## 5. Running the Interactive Dashboard
+
+Execute:
+
+```powershell
+python -m streamlit run app.py
+```
+
+Open the following address in a browser if it does not launch automatically:
+
+http://localhost:8501
+
+To stop the dashboard, press Ctrl+C in the terminal.
+
+## 6. Dashboard Modules
+
+### 6.1 Overview
+
+Displays security test results and provides automated verification of the implemented security controls.
+
+### 6.2 Identity and Access Management
+
+Demonstrates role-based authorization for students, faculty, finance officers, administrators, and application services.
+
+Access decisions are based on assigned permissions and authorized resource scope. Unauthorized requests are denied.
+
+### 6.3 Encryption Laboratory
+
+Uses Fernet authenticated symmetric encryption to demonstrate:
+
+- Plaintext encryption.
+- Correct-key decryption.
+- Incorrect-key rejection.
+- Ciphertext tampering detection.
+- Data confidentiality and integrity protection.
+
+### 6.4 Network Security
+
+Simulates restrictive network security rules for a three-tier university cloud architecture.
+
+Permitted communication:
+
+- Internet to Web Tier: TCP 443.
+- Web Tier to Application Tier: TCP 8443.
+- Application Tier to Database Tier: TCP 5432.
+
+Unauthorized traffic is denied according to the default-deny principle.
+
+### 6.5 Security Audit Logs
+
+Records dashboard security events, including authorization decisions and security test activities. Audit evidence can be exported in CSV format.
+
+## 7. Running the Original Demonstration
+
+Execute:
+
+```powershell
+python demo.py
+```
+
+The original demonstration verifies seven RBAC scenarios and three encryption tests. Temporary files are automatically removed after execution.
+
+## 8. Security Verification Results
+
+| Security Module | Total Tests | Passed |
+|---|---:|---:|
+| Role-Based Access Control | 9 | 9 |
+| Authenticated Encryption | 3 | 3 |
+| Network Security | 5 | 5 |
+| Total | 17 | 17 |
+
+Overall test success rate: 100%.
+
+All interactive dashboard modules were successfully tested in the local Windows environment.
+
+## 9. Running the Presentation
+
+Open `Presentation.html` in Chrome or Microsoft Edge.
+
+The presentation includes animated diagrams, interactive security scenarios, presenter notes, and viva preparation questions.
+
+No additional web server is required.
+
+## 10. Security Principles Demonstrated
+
+- Defence in depth.
+- Principle of least privilege.
+- Separation of duties.
+- Role-based access control.
+- Default-deny authorization.
+- Data confidentiality and integrity.
+- Network segmentation.
+- Security monitoring and auditing.
+
+## 11. Scope and Limitations
+
+This project is a local educational security laboratory using synthetic data.
+
+IAM and network security controls are implemented as application-level simulations. Fernet encryption performs actual cryptographic operations.
+
+The project does not deploy cloud infrastructure, configure live cloud firewalls, implement production authentication, or connect to a cloud key management service.
+
+No real university records, institutional credentials, paid cloud resources, or unauthorized systems are used.
+
+## 12. Conclusion
+
+The successful implementation and verification of all 17 security tests demonstrate how identity management, encryption, restrictive network policies, and security monitoring can work together to protect university cloud resources.
+
+The interactive dashboard provides a practical educational demonstration of the proposed layered cloud security architecture.
